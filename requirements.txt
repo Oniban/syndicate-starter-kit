@@ -1,0 +1,2 @@
+# Only needed for --server. `python bot.py --mock` needs nothing installed.
+websockets>=10.1
